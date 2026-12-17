@@ -1,0 +1,5 @@
+basic.show_number(3)
+basic.show_number(2)
+basic.show_number(1)
+basic.show_number(0)
+basic.clear_screen()
